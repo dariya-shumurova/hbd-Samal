@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Samal !</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+<script>
+for (let i = 0; i < 25; i++) {
+    let b = document.createElement("div");
+    b.className = "bubble";
+    b.style.left = Math.random() * 100 + "vw";
+    b.style.animationDuration = (5 + Math.random() * 5) + "s";
+    document.body.appendChild(b);
+}
+</script>
+
+
+<div class="hero">
+    <div class="decor decor1"></div>
+    <div class="decor decor2"></div>
+
+    <div class="content">
+        <h1 class="title">
+            🎉 С ДНЁМ РОЖДЕНИЯ, <span> САМАЛ</span> 🎂
+        </h1>
+
+        <p class="subtitle">Пусть этот день рождения будет особенным ✨</p>
+
+        <div class="photo-frame">
+            <div class="frame">
+                <img src="./img/samal.jpg" alt="photo">
+            </div>
+            <img class="hat" src="https://cdn-icons-png.flaticon.com/512/3468/3468371.png">
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>💌 wishes </h2>
+
+    <div class="text-box">
+        Самал, хочу тебя поздравить с днем рождения! Желаю чтобы ты достигла всех своих целей и
+        справлялась со всеми своими трудностями.Пусть твоя жизнь будет наполнена радостью и счастливыми
+        моментами. Я ценю,что у меня есть такая невероятная женгешка
+        как ты! Люблю тебя
+    </div>
+</div>
+
+<div class="photo-garland">
+    <h2>📸 memorises</h2>
+
+    <div class="garland">
+        <img src="./img/almaty samal n me.jpg" alt="">
+        <img src="./img/childhood.jpg" alt="">
+        <img src="./img/childhood2.jpg" alt="">
+        <img src="./img/samal n baha.jpg" alt="">
+        <img src="./img/samal n baha 2.jpg" alt="">
+    </div>
+</div>
+
+<div class="modal" id="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modal-img">
+</div>
+
+<script>
+const images = document.querySelectorAll(".garland img");
+const modal = document.getElementById("modal");
+const modalImg = document.getElementById("modal-img");
+const closeBtn = document.querySelector(".close");
+
+images.forEach(img => {
+    img.addEventListener("click", () => {
+        modal.style.display = "flex";
+        modalImg.src = img.src;
+    });
+});
+
+closeBtn.onclick = () => modal.style.display = "none";
+modal.onclick = () => modal.style.display = "none";
+</script>
+
+<footer>
+    Happy Birthday | 03.04.2026
+</footer>
+
+
+</body>
+</html>
